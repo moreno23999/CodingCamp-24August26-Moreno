@@ -1,0 +1,57 @@
+{
+  "technicalConstraints": {
+    "tc1_technologyStack": [
+      "HTML for structure",
+      "CSS for styling",
+      "Vanilla JavaScript (no frameworks like React, Vue, etc.)",
+      "No backend server required"
+    ],
+    "tc2_dataStorage": [
+      "Use browser Local Storage API",
+      "All data stored client-side only"
+    ],
+    "tc3_browserCompatibility": [
+      "Must work in modern browsers (Chrome, Firefox, Edge, Safari)",
+      "Can be used as standalone web app or browser extension"
+    ]
+  },
+  "nonFunctionalRequirements": {
+    "nfr1_simplicity": [
+      "Clean, minimal interface",
+      "Easy to understand and use",
+      "No complex setup required",
+      "No test setup required"
+    ],
+    "nfr2_performance": [
+      "Fast load time",
+      "Responsive UI interactions",
+      "No noticeable lag when updating data"
+    ],
+    "nfr3_visualDesign": [
+      "User-friendly aesthetic",
+      "Clear visual hierarchy",
+      "Readable typography"
+    ]
+  },
+  "requiredFeaturesMVP": {
+    "greeting": [
+      "Show current time and date",
+      "Show a greeting based on the time of day"
+    ],
+    "focusTimer": [
+      "25-minute timer",
+      "Start, stop, and reset buttons"
+    ],
+    "toDoList": [
+      "Add tasks",
+      "Edit tasks",
+      "Mark tasks as done",
+      "Delete tasks",
+      "Save tasks using Local Storage"
+    ],
+    "quickLinks": [
+      "Buttons that open favorite websites",
+      "Links must be saved in Local Storage"
+    ]
+  }
+}
